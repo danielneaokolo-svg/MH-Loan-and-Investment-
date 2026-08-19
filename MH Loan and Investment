@@ -1,1 +1,115 @@
-lo
+lo<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MH Workout - Loan & Investment</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#1d2733}
+header{background:#123b63;color:white;text-align:center;padding:50px 20px}
+header h1{margin:0 0 10px;font-size:38px}
+nav{text-align:center;background:white;padding:15px;border-bottom:1px solid #ddd}
+nav a{color:#123b63;text-decoration:none;font-weight:bold;margin:0 10px}
+main{max-width:900px;margin:auto;padding:25px 18px}
+section{background:white;margin:20px 0;padding:28px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.07)}
+h2{color:#123b63}
+.button,button{display:inline-block;background:#123b63;color:white;padding:13px 20px;border:0;border-radius:7px;text-decoration:none;font-size:16px}
+form{display:grid;gap:15px}
+label{font-weight:bold}
+input,select{width:100%;padding:13px;border:1px solid #bbb;border-radius:7px;font-size:16px}
+.notice{background:#fff8e6;border-left:4px solid #d49a00;padding:15px;line-height:1.5}
+footer{text-align:center;padding:30px;background:#123b63;color:white}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MH Workout</h1>
+<p>Loan & Investment Services</p>
+</header>
+
+<nav>
+<a href="#loan">Loan</a>
+<a href="#investment">Investment</a>
+<a href="#apply">Apply</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="loan">
+<h2>Loan Services</h2>
+<p>
+Submit an application to inquire about available loan services
+and eligibility requirements.
+</p>
+<a class="button" href="#apply">Apply for a Loan</a>
+</section>
+
+<section id="investment">
+<h2>Investment</h2>
+<p>
+Request information about available investment opportunities,
+terms, risks and eligibility.
+</p>
+<a class="button" href="#apply">Investment Inquiry</a>
+</section>
+
+<section id="apply">
+<h2>Application / Inquiry Form</h2>
+
+<form action="mailto:YOUR-EMAIL@example.com"
+method="post"
+enctype="text/plain">
+
+<label for="name">Your Name</label>
+<input id="name" name="Your Name" type="text" required>
+
+<label for="phone">Phone Number</label>
+<input id="phone" name="Phone Number" type="tel" required>
+
+<label for="email">Email Address</label>
+<input id="email" name="Email Address" type="email" required>
+
+<label for="service">Service</label>
+<select id="service" name="Service" required>
+<option value="">Select one</option>
+<option value="Loan">Loan</option>
+<option value="Investment">Investment</option>
+</select>
+
+<button type="submit">Submit Application</button>
+
+</form>
+</section>
+
+<section>
+<h2>Important Information</h2>
+
+<div class="notice">
+Loan approval and investment outcomes are not guaranteed.
+Applicants should review applicable terms, fees, risks and
+eligibility requirements before making a financial decision.
+Do not send money or sensitive financial information until
+you have independently verified the organization and transaction.
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact MH Workout</h2>
+<p>
+Use the application form above to contact MH Workout about
+loan or investment services.
+</p>
+</section>
+
+</main>
+
+<footer>
+&copy; 2026 MH Workout. All rights reserved.
+</footer>
+
+</body>
+</html>
